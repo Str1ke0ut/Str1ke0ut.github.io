@@ -90,6 +90,51 @@
       </div>
     </aside>
   </div>
+
+  <section class="music-panel panel" id="music" aria-labelledby="music-title">
+    <div class="panel-heading"><div><h2 id="music-title">KAIVAZ Music</h2><p>Selected tracks and upcoming releases.</p></div><span class="heading-mark">04</span></div>
+    <div class="music-player">
+      <div class="player-art" aria-hidden="true"><span>〆</span><small>KAIVAZ<br>ORIGINAL MUSIC</small></div>
+      <div class="player-main">
+        <span class="now-label">NOW PLAYING</span>
+        <div class="track-title" id="track-title">Select a track</div>
+        <div class="track-sub" id="track-sub">KAIVAZ / MUSIC LIBRARY</div>
+        <div class="progress-wrap">
+          <span id="current-time">0:00</span>
+          <input id="seek" type="range" min="0" max="100" value="0" aria-label="Track progress">
+          <span id="duration">0:00</span>
+        </div>
+        <div class="controls">
+          <button id="prev" type="button" aria-label="Previous track">|◀</button>
+          <button class="play" id="play" type="button" aria-label="Play or pause">▶</button>
+          <button id="next" type="button" aria-label="Next track">▶|</button>
+          <label class="volume-label" for="volume">VOLUME</label>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+        </div>
+      </div>
+    </div>
+    <ul class="track-list" id="track-list" aria-label="Available tracks"></ul>
+    <div class="upcoming-heading">
+      <span class="section-label">NEXT TRANSMISSIONS</span>
+      <h3>Upcoming <span>Releases</span></h3>
+      <p>New music in development — release dates will be announced.</p>
+    </div>
+    <div class="upcoming-grid">
+      <article class="upcoming-card reflections">
+        <div class="upcoming-top"><span>ALBUM // UPCOMING</span><span class="coming-soon">COMING SOON</span></div>
+        <div class="upcoming-art"><span>R.</span><small>KAIVAZ — FULL-LENGTH PROJECT</small></div>
+        <h3>REFLECTIONS</h3>
+        <p>An upcoming KAIVAZ album. More details and release information will be announced.</p>
+      </article>
+      <article class="upcoming-card kaleidoscope">
+        <div class="upcoming-top"><span>SINGLE // UPCOMING</span><span class="coming-soon">COMING SOON</span></div>
+        <div class="upcoming-art"><span>K.</span><small>KAIVAZ — NEW SINGLE</small></div>
+        <h3>KALEIDOSCOPE</h3>
+        <p>An upcoming KAIVAZ single. More details and release information will be announced.</p>
+      </article>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+  </section>
 </main>
 
 <footer class="footer-main">
@@ -114,5 +159,5 @@
   </div>
   <div class="footer-bottom"><span>〆 © <span data-year>2026</span> Kaivaz. All Rights Reserved.</span><span>CREATE <b>•</b> EVOLVE <b>•</b> LEAVE A LEGACY</span><span>Built with passion. For the dreamers. 〆</span></div>
 </footer>
-<script src="main.js"></script>
+<script src="main.js"></script>\n<script src="assets/js/songs.js"></script>\n<script src="assets/js/app.js"></script>
 </body></html>
